@@ -1,13 +1,11 @@
 # NavigicAI
 
-NavigicAI is building an autonomous vehicle for the human mind.
+Navigic builds managed AI support agents for customer support and internal support.
 
-We are creating AI-native software that helps people navigate thought, work, decisions, and personal knowledge with more agency, clarity, and continuity.
-
-Our first product direction is a Mac-first AI agent experience.
+Teams use Navigic to create agents, ground them in approved knowledge, publish them to channels such as a website widget, and review conversations, handoffs, and quality signals.
 
 ## Links
 
 - Website: [navigic.ai](https://navigic.ai)
+- Docs: [navigic.ai/docs](https://navigic.ai/docs/)
 - Contact: [hello@navigic.ai](mailto:hello@navigic.ai)
-
